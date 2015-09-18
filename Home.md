@@ -1,4 +1,4 @@
-How-to-create-Stations-in-zones-XR- wiki!
+How-to-create-Stations-in-zones-XR
 
 Sure thing mate!  I am presuming you know how to extract the files, if not I suggest Sedir's Extractor http://forum.egosoft.com/viewtopic.php?t=349543
 

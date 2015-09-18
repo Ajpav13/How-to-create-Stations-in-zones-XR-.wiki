@@ -18,7 +18,7 @@ You'll see this:<macro name="Hiigara_Zone_010106_macro" class="zone">
 				</offset>
 			</connection>
 
-3) Add the following line of code between: <!-- Build Locations --> & <connection ref="buildcon1"> .
+3) Add the following line of code under: <!-- Build Locations -->.
 
 
                    <!-- Outpost -->

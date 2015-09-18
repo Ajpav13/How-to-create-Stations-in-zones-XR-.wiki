@@ -72,4 +72,4 @@ Notes:
 
 -If you choose to place other stations in-game, I suggest you use the "buildcon" positions, which is referenced by the code: <position x="-15000" y="0" z="-15000" /> and then simply delete that entire node.
 
-Let me know if you have any questions whatsoever - Always happy  to help! :thumb_up: 
+Let me know if you have any questions whatsoever - Always happy  to help! :+1: 

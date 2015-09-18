@@ -72,4 +72,7 @@ Notes:
 
 -If you choose to place other stations in-game, I suggest you use the "buildcon" positions, which is referenced by the code: <position x="-15000" y="0" z="-15000" /> and then simply delete that entire node.
 
+-<connection name="$AlbOutpost5" ; "$AlbOutpost5" is the "custom name" for the xml document which allows the code to differentiate between that station and another that uses the same macro 
+(in this case: struct_bt_alb_outpost_macro), it does NOT show up in-game.  You can change it to whatever you want, BUT it MUST have the "$" (dollar sign) before the name you choose.
+
 Let me know if you have any questions whatsoever - Always happy  to help! :+1: 

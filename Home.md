@@ -20,6 +20,7 @@ You'll see this:<macro name="Hiigara_Zone_010106_macro" class="zone">
 
 3) Add the following line of code between: <!-- Build Locations --> & <connection ref="buildcon1">
 
+
                    <!-- Outpost -->
 			<connection name="$AlbOutpost5" ref="stations">
 				<offset>
